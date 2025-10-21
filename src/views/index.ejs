@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Define que el documento es HTML5 -->
+<html lang="en">
+<!-- Comienza el documento HTML y especifica que está en español -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Establece la codificación de caracteres como UTF-8 -->
+
+    <title>Bienvenidos a MercadoLiebre</title>
+    <!-- Título de la página que se muestra en la pestaña del navegador -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura el diseño responsivo para que se vea bien en todos los dispositivos -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <!-- Importa la fuente Roboto desde Google Fonts -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+    <!-- Importa la librería de iconos Font Awesome para usar íconos -->
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <!-- Enlaza el archivo CSS externo que contiene todos los estilos -->
+</head>
+
+<body>
+    <!-- Comienza el cuerpo del documento -->
+ <%- include ('./partials/header.ejs'); %>
+    
+
+    <section class="banner">
+        <img src="/images/banner.jpg" alt="Promoción principal">
+    </section>
+    <main>
+        <% if (query && query.login === 'success') { %>
+            <div class="alert alert-success">Inicio de sesión correcto</div>
+        <% } %>
+        <section class="last-visit">
+            <h3>Productos</h3>
+            <div class="products">
+             <% let contador = 0; %>
+             <% data.forEach((elemento,index)=>{  %>
+                <% if (contador < 4) { %>
+                <article class="product-card">
+                    <div class="image-container">
+                        <img src="/images/<%= elemento.img %>" alt="Cafetera" class="product_img">
+                    </div>
+                    <div class="main-article">
+                        <i class="fas fa-truck"></i>
+                        <p class="price">$<%= elemento.precio %></p>
+                        <p class="discount">40% off</p>
+                        <h4 class="description"><%= elemento.nombre %></h4>
+                    </div>
+                </article>
+                <% contador++; %>
+               <% } %>
+             <% }); %>
+               
+            </div>
+        </section>
+        <section id="offers">
+            <div class="last-visit">
+                <h3>Servicios</h3>
+            </div>
+              <div class="products">
+                <% let contadoor = 0; %>
+             <% dataa.forEach((elemento,index)=>{  %>
+                <% if (index < 4) { %>
+                <article class="product-card">
+                    <div class="image-container">
+                        <img src="/images/<%= elemento.img %>" alt="Cafetera" class="product_img">
+                    </div>
+                    <div class="main-article">
+                        <i class="fas fa-truck"></i>
+                        <p class="price">$<%= elemento.precio %></p>
+                        <p class="discount">40% off</p>
+                        <h4 class="description"><%= elemento.nombre %></h4>
+                    </div>
+                </article>
+               <% } %>
+             <% }); %>
+        </div>
+        </section>
+    </main>
+   
+
+    
+<%- include ('./partials/footer.ejs'); %>
+
+   
+</body>
+</html>

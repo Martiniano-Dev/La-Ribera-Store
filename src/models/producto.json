@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "nombre": "Cafetera",
+        "precio": "100.000",
+        "img": "img-cafetera-moulinex.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Macbook pro",
+        "precio": "50.000",
+        "img": "img-macbook-pro-2019.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Smart TV Samsung",
+        "precio": "10.000",
+        "img": "img-tv-samsung-smart.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Samsung Galaxy S10",
+        "precio": "5.000",
+        "img": "img-samsung-galaxy-s10.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Plato",
+        "precio": "15.000",
+        "img": "img-plato.jpg"
+    },
+    {
+        "id": 1760953049336,
+        "nombre": "Iphone 17 pro max",
+        "precio": "2000000",
+        "img": "iphone-17.jpg"
+    }
+]

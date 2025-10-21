@@ -1,0 +1,412 @@
+/* Importa la fuente Sansation desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+/* Reset básico y box-sizing para un modelo de caja más predecible */
+* {
+  margin: 0; /* elimina márgenes por defecto */
+  padding: 0; /* elimina relleno por defecto */
+  box-sizing: border-box; /* hace que el padding y el border no aumenten el tamaño del elemento */
+}
+
+/* Estilos generales del body */
+body {
+  font-family: "Sansation", sans-serif; /* aplica la fuente Sansation */
+  background: linear-gradient(to right, #e6f5e6, #ffffff); /* fondo degradado de verde claro a blanco */
+  color: #1d1d1d; /* color de texto principal */
+  line-height: 1.6; /* altura entre líneas para mejor lectura */
+}
+
+/* ------------------ HEADER ------------------ */
+.main-header {
+  background: linear-gradient(to right, #203b22, #305832); /* fondo verde oscuro a medio */
+  color: white; /* texto blanco */
+  padding: 20px 30px; /* espacio interno del header */
+  display: flex; /* layout flexible para distribuir contenido */
+  justify-content: space-between; /* separa logo y menú */
+  align-items: center; /* centra verticalmente */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* sombra sutil inferior */
+  position: sticky; /* permanece fijo arriba al hacer scroll */
+  top: 0; /* anclado arriba */
+  z-index: 1000; /* se asegura que esté encima de otros elementos */
+}
+
+/* Logo principal */
+.logo {
+  font-size: 32px; /* tamaño grande */
+  font-weight: 700; /* negrita */
+  letter-spacing: 1.5px; /* espacio entre letras */
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* sombra de texto */
+}
+
+/* Navegación principal */
+.main-nav ul {
+  display: flex; /* los links se colocan en línea */
+  list-style: none; /* sin viñetas */
+}
+
+.main-nav li {
+  margin-left: 20px; /* separación entre ítems */
+}
+
+.main-nav a {
+  color: white; /* color del texto */
+  text-decoration: none; /* sin subrayado */
+  font-weight: bold; /* texto en negrita */
+  padding: 10px 16px; /* relleno interno */
+  border-radius: 20px; /* bordes redondeados */
+  transition: all 0.3s ease; /* transición suave para efectos */
+}
+
+.main-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.25); /* fondo al pasar el mouse */
+  transform: scale(1.05); /* agranda ligeramente */
+}
+
+/* Estilos del botón hamburguesa */
+.menu-toggle {
+  display: none; /* se mostrará solo en pantallas pequeñas */
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  gap: 4px;
+}
+.menu-toggle .bar {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: white;
+  margin: 4px 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* ------------------ BANNER ------------------ */
+.banner img {
+  width: 100%; /* ocupa todo el ancho */
+  height: auto; /* mantiene proporciones */
+  max-height: 400px; /* altura máxima */
+  object-fit: cover; /* cubre el contenedor sin deformarse */
+  border-bottom: 4px solid #43a047; /* borde inferior verde */
+}
+
+/* ------------------ SECCIONES PRINCIPALES ------------------ */
+main {
+  padding: 50px 30px; /* espacio interno */
+  display: flex; /* layout en columna */
+  flex-direction: column;
+  gap: 50px; /* separación entre secciones */
+}
+
+/* Títulos de secciones */
+.last-visit h3,
+.offers h3 {
+  font-size: 32px; /* tamaño grande */
+  margin-bottom: 25px; /* espacio inferior */
+  color: #1b5e20; /* verde intenso */
+  border-left: 8px solid #66bb6a; /* línea verde a la izquierda */
+  padding-left: 15px; /* separación del texto respecto a la línea */
+  text-transform: uppercase; /* texto en mayúsculas */
+}
+
+/* Contenedor de productos */
+.products {
+  display: flex; /* layout flexible */
+  flex-wrap: wrap; /* permite que los productos salten de línea */
+  gap: 30px; /* espacio entre productos */
+  justify-content: center; /* centrado horizontal */
+}
+
+/* Cada tarjeta de producto */
+article {
+  background-color: #ffffff; /* fondo blanco */
+  border-radius: 15px; /* esquinas redondeadas */
+  width: 100%; /* ancho flexible (permite responsividad) */
+  max-width: 240px; /* pero no mayor a 240px en pantallas grandes */
+  box-shadow: 0 8px 16px rgba(0, 128, 0, 0.1); /* sombra suave verde */
+  overflow: hidden; /* oculta desbordes */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* animación suave */
+  cursor: pointer; /* cursor tipo "mano" */
+}
+
+article:hover {
+  transform: translateY(-10px); /* eleva al pasar el mouse */
+  box-shadow: 0 12px 24px rgba(0, 128, 0, 0.2); /* sombra más fuerte */
+}
+
+/* Imagen del producto */
+.product_img {
+  width: 100%; /* ocupa todo el ancho del contenedor */
+  height: auto; /* mantiene proporción */
+  object-fit: cover; /* recorta sin deformar */
+}
+
+/* Contenido del artículo */
+.main-article {
+  padding: 20px; /* espacio interno */
+  text-align: center; /* texto centrado */
+}
+
+.price {
+  font-size: 22px; /* tamaño de letra grande */
+  color: #2e7d32; /* verde oscuro */
+  font-weight: 700; /* negrita */
+  margin-bottom: 10px; /* espacio inferior */
+}
+
+.discount {
+  color: #c62828; /* rojo intenso */
+  font-weight: bold; /* negrita */
+  margin-bottom: 10px; /* espacio inferior */
+}
+
+.description {
+  font-size: 16px; /* tamaño de letra normal */
+  color: #555; /* gris oscuro */
+  line-height: 1.4; /* altura entre líneas */
+}
+
+/* ------------------ FOOTER ------------------ */
+footer {
+  background-color: #1b5e20; /* verde oscuro */
+  color: white; /* texto blanco */
+  padding: 40px 30px 20px; /* espacio interno */
+  margin-top: 60px; /* espacio respecto a lo anterior */
+}
+
+/* Contenedor del footer con columnas */
+.footer-container {
+  display: flex; /* distribución horizontal */
+  flex-wrap: wrap; /* permite saltos de línea */
+  justify-content: space-between; /* separación entre columnas */
+  align-items: flex-start; /* alineación arriba */
+  gap: 30px; /* espacio entre bloques */
+}
+
+/* Cada bloque del footer */
+.footer-section {
+  flex: 1; /* ocupa espacio proporcional */
+  min-width: 180px; /* ancho mínimo */
+}
+
+/* Título de cada sección */
+.footer-section h4 {
+  font-size: 18px; /* tamaño mediano */
+  margin-bottom: 15px; /* separación abajo */
+  color: #c8e6c9; /* verde claro */
+  border-bottom: 2px solid #66bb6a; /* subrayado verde */
+  padding-bottom: 6px; /* espacio con el texto */
+  text-transform: uppercase; /* mayúsculas */
+}
+
+/* Lista de enlaces */
+.footer-section ul {
+  list-style: none; /* sin viñetas */
+  padding: 0; /* sin relleno */
+}
+
+.footer-section li {
+  margin-bottom: 10px; /* separación entre ítems */
+}
+
+.footer-section a {
+  color: #c8e6c9; /* verde claro */
+  text-decoration: none; /* sin subrayado */
+  font-size: 15px; /* tamaño normal */
+  transition: color 0.3s ease; /* transición de color suave */
+}
+
+.footer-section a:hover {
+  color: #ffffff; /* blanco al pasar el mouse */
+}
+
+/* Redes sociales: solo texto o íconos */
+.footer-socials a {
+  display: inline-block; /* íconos en línea */
+  margin-right: 15px; /* separación entre íconos */
+  font-size: 18px; /* tamaño de ícono/texto */
+  color: #a5d6a7; /* verde muy claro */
+  transition: color 0.3s; /* transición de color */
+}
+
+.footer-socials a:hover {
+  color: white; /* blanco al pasar el mouse */
+}
+
+/* Línea final de copyright */
+.copyright {
+  text-align: center; /* centrado */
+  margin-top: 40px; /* espacio arriba */
+  font-size: 14px; /* texto pequeño */
+  color: #a5d6a7; /* verde claro */
+}
+
+/* ------------------ FORMULARIO DE CONTACTO ------------------ */
+.contact-form {
+  background-color: #e8f5e9; /* fondo verde claro */
+  border-top: 3px solid #43a047; /* borde superior verde */
+  padding: 40px 20px; /* espacio interno */
+  margin-top: 40px; /* separación del contenido anterior */
+}
+
+.contact-form h3 {
+  font-size: 28px; /* tamaño grande */
+  color: #2e7d32; /* verde intenso */
+  text-align: center; /* centrado */
+  margin-bottom: 30px; /* separación inferior */
+}
+
+.contact-form form {
+  max-width: 600px; /* ancho máximo del formulario */
+  margin: 0 auto; /* centrado horizontal */
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* espacio entre campos */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column; /* los campos van uno debajo del otro */
+}
+
+.form-group label {
+  font-weight: bold; /* etiqueta en negrita */
+  color: #1b5e20; /* verde oscuro */
+  margin-bottom: 5px; /* espacio con el campo */
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px; /* espacio interno */
+  border: 1px solid #c8e6c9; /* borde verde claro */
+  border-radius: 5px; /* bordes redondeados */
+  font-size: 16px; /* texto mediano */
+  font-family: 'Roboto', sans-serif; /* fuente secundaria */
+  background-color: #ffffff; /* fondo blanco */
+  transition: border 0.3s; /* transición suave en foco */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #66bb6a; /* cambia el borde al hacer foco */
+  outline: none; /* elimina el borde azul del navegador */
+}
+
+.btn-submit {
+  background-color: #43a047; /* verde medio */
+  color: white; /* texto blanco */
+  padding: 12px 20px; /* espacio interno */
+  border: none; /* sin borde */
+  border-radius: 5px; /* bordes redondeados */
+  font-size: 16px; /* tamaño de letra */
+  font-weight: bold; /* negrita */
+  cursor: pointer; /* cursor tipo "mano" */
+  transition: background 0.3s; /* transición suave de color */
+}
+
+.btn-submit:hover {
+  background-color: #388e3c; /* cambia a verde más oscuro al pasar el mouse */
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+/* Móviles y pantallas pequeñas */
+@media (max-width: 768px) {
+  .main-header {
+    padding: 12px 16px;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Oculta el nav por defecto en móviles y muestra botón hamburguesa */
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-nav {
+    display: none; /* oculto hasta que se abra */
+    width: 100%;
+  }
+
+  .main-nav.open {
+    display: block;
+    background: linear-gradient(to bottom, rgba(32,59,34,0.95), rgba(32,59,34,0.95));
+    padding: 12px 16px;
+    border-radius: 8px;
+  }
+
+  .main-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 0;
+    margin-top: 10px;
+  }
+
+  .banner img {
+    max-height: 220px;
+  }
+
+  main {
+    padding: 20px 16px;
+    gap: 30px;
+  }
+
+  .products {
+    display: grid;
+    grid-template-columns: 1fr; /* una columna en móviles */
+    gap: 18px;
+  }
+
+  article {
+    max-width: 100%;
+  }
+
+  .contact-form, .register-form, .login-form, .sales-form {
+    padding: 20px;
+  }
+}
+
+/* Tablets y pantallas medianas */
+@media (min-width: 481px) and (max-width: 768px) {
+  .main-header {
+    padding: 14px 18px;
+  }
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .products {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* dos columnas en tablets */
+    gap: 20px;
+  }
+
+  main {
+    padding: 30px 20px;
+  }
+}
+
+/* Escritorio pequeño y superior: usa la versión original con ajuste de grid */
+@media (min-width: 769px) {
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    align-items: start;
+  }
+
+  main {
+    padding: 50px 60px;
+  }
+}

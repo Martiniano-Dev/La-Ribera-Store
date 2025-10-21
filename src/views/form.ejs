@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <%- include ('./partials/header.ejs'); %>
+    
+<section class="contact-form">
+        <!-- Formulario de contacto -->
+        <h3>¡Contactanos!</h3>
+        <form action="/form" method="POST">
+            <!-- Formulario con método POST -->
+            <div class="form-group">
+                <!-- Grupo de campo para nombre -->
+                <label for="name">Nombre:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <!-- Grupo de campo para correo -->
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <!-- Grupo de campo para mensaje -->
+                <label for="message">Mensaje:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar</button>
+            <!-- Botón para enviar el formulario -->
+        </form>
+    </section>
+    <%- include ('./partials/footer.ejs'); %>
+</body>
+</html>

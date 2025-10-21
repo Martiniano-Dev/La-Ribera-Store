@@ -1,0 +1,29 @@
+[
+    {
+        "id":1,
+        "nombre":"Limpieza",  
+        "precio":"50.000",
+        "img": "img-limpieza.jpg"
+    }
+    ,
+    {
+        "id":2,
+        "nombre":"Mantenimiento",  
+        "precio":"80.000",
+        "img": "img-mantenimiento.jpg"
+    }
+    ,
+    {
+        "id":3,
+        "nombre":"Reparación",  
+        "precio":"120.000",
+        "img": "img-reparacion.jpg"
+    }
+    ,
+    {
+        "id":4,
+        "nombre":"Instalación",  
+        "precio":"200.000",
+        "img": "img-instalacion.jpg"
+    }
+]
